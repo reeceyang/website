@@ -3,6 +3,5 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://reeceyang.github.io',
-    base: '/website',
+    site: 'https://renee.bleebo.dev',
 });
